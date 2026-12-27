@@ -186,7 +186,8 @@ I build AI agents that do the work ⚔️
 - Black #111214, off-white #F4F4F6, light grey background #E4E4E8
 - Font: Outfit SemiBold (600)
 - White robot on dark backgrounds, black robot on light backgrounds
-- **Red is only for danger in videos** (for example a smash, or people fearing AI). Everything else stays black and white.
+- **Red is only for danger in videos** (for example a smash, or people fearing AI). Everything else stays black and white, apart from the caption highlight.
+- Captions highlight each word as it is spoken: black text on a yellow box (#FFD22E). Danger words get a red box with white text.
 - The logo never has red. Keep its normal eyes.
 - For AI agents in videos, use the agent robot with a body and hands, not the sword mascot. Its eyes are red only when AI is shown as a danger, and normal when AI is helping.
 - The sword mascot is only for the TechAssassin logo.
