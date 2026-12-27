@@ -186,7 +186,10 @@ I build AI agents that do the work ⚔️
 - Black #111214, off-white #F4F4F6, light grey background #E4E4E8
 - Font: Outfit SemiBold (600)
 - White robot on dark backgrounds, black robot on light backgrounds
-- Suggested but not decided: red eyes only, everything else black and white
+- **Red is only for danger in videos** (for example a smash, or people fearing AI). Everything else stays black and white.
+- The logo never has red. Keep its normal eyes.
+- For AI agents in videos, use the agent robot with a body and hands, not the sword mascot. Its eyes are red only when AI is shown as a danger, and normal when AI is helping.
+- The sword mascot is only for the TechAssassin logo.
 
 **Not used:** the ChatGPT logo, because the account could look like it is run by OpenAI.
 
@@ -230,7 +233,6 @@ These links are private to Sultan's accounts. A Claude Code session needs the fi
 - On camera, or voiceover with visuals? The shot list depends on this.
 - Main goal: growing an audience or getting clients?
 - Which bio?
-- Red eyes on the logo, or stay black and white?
 - Which platforms besides Instagram? Are banners needed?
 - Is Taskit's code already on GitHub?
 
