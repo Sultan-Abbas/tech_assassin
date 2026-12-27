@@ -1,19 +1,14 @@
 In 1831, tailors in Paris smashed 80 sewing machines,
 afraid they'd lose their jobs.
-Today, many people fear AI agents the same way.
+Today, many people fear AI the same way.
 
-But think about how a tailor works.
-The brain plans the suit.
-The hands sew it.
-And your order says what to make.
+But now, the sewing machine is a key part of a tailor's work.
+It helps them improve quality, work faster, and deliver sooner.
 
-An AI agent works in a similar way.
-The LLM is the brain.
-Tools are the hands.
-Your goal is the context.
-
+AI can do the same for us.
 Claude can search the web and write you a report.
-Cursor and Antigravity can write code, run it, and fix it.
+It can also help you design and build systems
+that solve real-life problems.
 
 Tailors didn't disappear.
 They got a faster tool.

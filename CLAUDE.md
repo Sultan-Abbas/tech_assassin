@@ -100,12 +100,13 @@ People thought sewing machines would end tailoring. They gave tailors a faster t
 
 ## 6. Scripts
 
-### Video 1, current version: Intro (120 words, about 48 seconds)
+### Video 1, current version: Intro (106 words, about 42 seconds)
 
 The script is in `content-creation/scripts/video-1-intro-to-ai-agents.txt`. Edit it there, not here.
 
-- It compares a tailor (brain, hands, order) with an AI agent (LLM, tools, goal).
-- The examples are Claude, Cursor and Antigravity. Taskit is saved for the second video.
+- Message: the sewing machine became a key part of a tailor's work, and AI can help us work faster and deliver sooner in the same way.
+- The example is Claude. Taskit is saved for the second video.
+- The brain, hands and context comparison was taken out of Video 1. Use it in a later video about what an AI agent is.
 
 ### Earlier, longer version: What is an AI agent? (about 75 seconds)
 
