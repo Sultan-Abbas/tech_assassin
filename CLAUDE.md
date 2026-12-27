@@ -8,6 +8,7 @@ Content channel about agentic AI, run by Sultan. This file records everything de
 - Keep videos as short as possible.
 - Use simple words and short sentences. No hype.
 - Keep designs minimal.
+- **No music in any video.** Use his voice, other vocals, and natural sound effects instead. Do not suggest adding a music track.
 - Sultan gives rough ideas, often by voice. Improve them, keep his meaning, and say what changed and why.
 - When he edits a design himself, keep his edits.
 - Check facts before they go into a script. Correct technical mistakes, because developers will be watching.
