@@ -99,20 +99,12 @@ People thought sewing machines would end tailoring. They gave tailors a faster t
 
 ## 6. Scripts
 
-### Video 1, current version: Intro (97 words, about 40 seconds)
+### Video 1, current version: Intro (120 words, about 48 seconds)
 
-In 1831, tailors in Paris smashed 80 sewing machines, afraid they'd lose their jobs. Today, people fear AI agents the same way.
+The script is in `content-creation/scripts/video-1-intro-to-ai-agents.txt`. Edit it there, not here.
 
-But an agent is simple. The LLM is the brain. Tools are the hands. Your goal is the context.
-
-I'm Sultan, a software engineering student. I built one into my app, Taskit: give it a goal, and it plans your days. You approve, and it adds the tasks.
-
-On this channel, I find real problems, build AI agents to fix them, and show you everything.
-
-Don't fight the machine. Learn to drive it. Follow TechAssassin.
-
-- 30-second version: cut the first paragraph and start with "An AI agent is simple."
-- Show Taskit making a real plan while he talks about it.
+- It compares a tailor (brain, hands, order) with an AI agent (LLM, tools, goal).
+- The examples are Claude, Cursor and Antigravity. Taskit is saved for the second video.
 
 ### Earlier, longer version: What is an AI agent? (about 75 seconds)
 
@@ -214,6 +206,7 @@ When uploading to Instagram, don't zoom in on the crop screen, or the sword may 
 
 ### Where everything is
 
+- Repo: `content-creation/scripts` for scripts (.txt files), `content-creation/assets` for images and other assets
 - Drive, TechAssassin folder: https://drive.google.com/drive/folders/1DcoMFLF6hF21OMM-S8AQ7oLwgVKJkJzt
 - Drive, assets: https://drive.google.com/drive/folders/1tmU1W-wP69t9vhnXohj9OffZx0xiQmAK
 - Drive, scripts: https://drive.google.com/drive/folders/1-dl5K_TVaO8JrdOK1mZTR2KmQ9RVx2LH
