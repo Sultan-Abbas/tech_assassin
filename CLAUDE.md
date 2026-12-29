@@ -8,6 +8,7 @@ Content channel about agentic AI, run by Sultan. This file records everything de
 - Keep videos as short as possible.
 - Use simple words and short sentences. No hype.
 - Keep designs minimal.
+- Making a video? Follow section 12. Video 2 is the style to match.
 - **No music unless Sultan asks for it.** Use his voice, other vocals, and natural sound effects by default, and do not suggest adding a music track. Video 2 is an exception: he chose a track himself, kept very quiet under his voice.
 - Sultan gives rough ideas, often by voice. Improve them, keep his meaning, and say what changed and why.
 - When he edits a design himself, keep his edits.
@@ -198,7 +199,7 @@ I build AI agents that do the work ⚔️
 - Black #111214, off-white #F4F4F6, light grey background #E4E4E8
 - Font: Outfit SemiBold (600)
 - White robot on dark backgrounds, black robot on light backgrounds
-- **Red is only for danger in videos** (for example a smash, or people fearing AI). Everything else stays black and white, apart from the caption highlight.
+- **Red is only for danger in videos** (for example a smash, or people fearing AI). In the Video 1 look, everything else stays black and white, apart from the caption highlight. The Video 2 look uses Taskit's colours (section 12).
 - Captions highlight each word as it is spoken: black text on a yellow box (#FFD22E). Danger words get a red box with white text.
 - The logo never has red. Keep its normal eyes.
 - For AI agents in videos, use the agent robot with a body and hands, not the sword mascot. Its eyes are red only when AI is shown as a danger, and normal when AI is helping.
@@ -254,3 +255,108 @@ These links are private to Sultan's accounts. A Claude Code session needs the fi
 2. Record Taskit making a real plan.
 3. Write the agent memory script.
 4. Connect Taskit's MCP tool.
+
+## 12. How we make videos (the recipe)
+
+Sultan approved Video 2 (draft 13). Use its style by default, so every video feels like the same channel. Video 1 is the simpler black and white look, for serious or history topics.
+
+### What makes it work
+
+1. **A small story, not a lecture.** One character has one real problem. The agent solves it. The viewer sees themselves in it.
+2. **Start with the action.** No greeting and no intro. The first line is already the story ("Teach me agentic memory and make a 20-day plan").
+3. **One joke near the start, then silence.** Joke, meme sound, hard cut to black, crickets. The silence is what makes it funny.
+4. **One clear turn.** "The plan wasn't the problem." Problem before it, solution after it.
+5. **Show each idea as a thing.** LLM = the robot's head lights up. MCP tools = its hands appear. Reminder = a phone notification.
+6. **Show the use case, don't advertise the app.**
+7. **End with a question** the viewer can answer in the comments, then one action, then the logo with Follow changing to Following.
+
+### Story order
+
+| Part | Video 2 example | About |
+| --- | --- | --- |
+| Hook | He asks AI for a plan | 3 s |
+| Joke | "Ek naye CEO ki bhi toh zaroorat hogi" + black screen | 11 s |
+| Time passes | Sleeping, "30 days later", he makes the same plan again | 12 s |
+| Problem | He finds the old chat, embarrassed | 8 s |
+| Solution | The agent thinks, asks, he says yes, tasks are added | 16 s |
+| Result | Notification, "Day 1 done" | 6 s |
+| Question and action | "What's yours?", stop scrolling, install, follow | 13 s |
+
+Aim for 40 to 70 seconds, and shorter if the story allows it.
+
+### Script
+
+- Urdu and English mixed, in full sentences, the way Sultan really talks. Captions in Roman Urdu.
+- Short lines. One idea in each line. Every line needs its own picture.
+- Only true facts. The agent asks before it adds anything.
+
+### Voice
+
+- Sultan records it. Never use an AI voice in the final video.
+- Ask for a quiet room, the phone a hand's width away, one line at a time with a short pause between lines, and two takes of important lines.
+- Remove background noise, cut long pauses and mistakes, keep the energy, and set every line to the same volume.
+- Transcribe the recording first and match it to the script. The script follows what he really said.
+- Build the picture around the voice. Time every caption, mouth movement, cut and sound to the exact word.
+
+### Look
+
+- Vertical 1080 x 1920, 30 frames per second.
+- **Character:** a 3D toy-brick style student with round glasses, dark hair and a hoodie. Smooth and rounded, with soft light, clean normals and no parts passing through each other. His mouth moves with the voice, and his face changes with every line: happy, smug with sunglasses, shocked, embarrassed, asleep. Never call him by a toy brand's name.
+- **Agent:** the white robot with a body and hands. It is friendly, so no red eyes.
+- **Background:** one plain gradient for each scene, and a new colour when the mood changes. Purple #9A5CEC to #6527BC, teal #59DCCB to #2BA79B, night #241539 to #150A24, pure black for the joke and for sleep.
+- **Accents:** pink #F8A2C1, orange #FFBD43, teal #55DCCD, blue #A6BCF5, lilac #D2B6F2. Dark text #27123D. Buttons #702EC2.
+- **Font:** Gabarito for this look. Outfit for the logo and for the Video 1 look.
+- **Screens:** white cards, 60 px round corners on the 1080 px video, soft shadows, and the same size and place in every scene. Copy the real app's screens.
+- **Layout:** card at the top, character in the middle, captions over his chest. Keep the bottom fifth free of important text, because Instagram covers it.
+- **Captions:** 1 to 3 words at a time. The word being spoken is dark text in a yellow box. The others are white with a dark outline.
+
+### Movement
+
+- Something new on screen every 1 to 3 seconds.
+- Things pop in with a small bounce, always on the exact word.
+- Quick zoom in on a joke or a shock. Slow push in on calm lines. Small shake on a hit.
+- Hard cuts for jokes, quick wipes between scenes.
+- Show taps with a finger dot, then show the result (Install to Installed, Follow to Following).
+
+### Sound
+
+- The voice is always the loudest. Keep it at least 10 dB above everything else together while he speaks.
+- Final level about -14 LUFS, with peaks below -1 dB. Video 1, at -19.5, was too quiet.
+- Give every visible action a small, soft sound: pop, tap, whoosh, typing, notification.
+- Real sounds set the scene: crickets for awkward silence, snoring and crickets for sleep. They must be clear.
+- At most one meme sound in a video, right after the joke, trimmed to the funny part.
+- No humming and no crowd "aww". Sultan did not like them.
+- Music only when he asks for it, very quiet, with the climax on the logo. It stops completely for the joke and the sleep scene.
+- Check the rights for any music or meme sound before posting.
+
+### How it is built
+
+- Each frame is drawn by a web page (HTML, SVG and three.js) at 540 x 960, captured at double size with Playwright, then joined with ffmpeg.
+- One timeline file holds the start time of every spoken word. Scenes, captions and sounds all read from it, so a new recording moves everything together.
+- When only the ending changes, render only the ending again.
+
+### Steps
+
+1. Agree on the idea and the one message.
+2. Write the script with a scene note for each line. Sultan approves it.
+3. Make a storyboard if the look is new.
+4. Sultan records and sends his voice.
+5. Clean it, cut it and time every word.
+6. Build the scenes, then look at test frames before the full render.
+7. Add the sounds and check the levels.
+8. Send a draft. Change only what he asks for, and keep the rest the same.
+9. When he says it is final, save the script in the repo. Then write the caption and pinned comment.
+
+### Check before sending
+
+- Every caption matches what he says.
+- No text is cut off, overlapping, or in the bottom fifth.
+- Nothing passes through the character's body.
+- Every line is equally loud, and no effect covers a word.
+- The name is TechAssassin and the logo has no red.
+- The file plays from start to end.
+
+### Caption and comment
+
+- Caption: a funny first line, one line on what was built, one question, where the link is, and three hashtags.
+- Links in comments and captions can't be tapped on Instagram. Put the link in the bio, and say "Link in bio" in the video too.
