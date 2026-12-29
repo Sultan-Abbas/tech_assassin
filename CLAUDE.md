@@ -1,6 +1,6 @@
 # TechAssassin: full project context
 
-Content channel about agentic AI, run by Sultan. This file records everything decided up to 27 December 2026. Read it before starting any task.
+Content channel about agentic AI, run by Sultan. This file records everything decided up to 29 December 2026. Read it before starting any task.
 
 ## 1. Rules to always follow
 
@@ -8,7 +8,7 @@ Content channel about agentic AI, run by Sultan. This file records everything de
 - Keep videos as short as possible.
 - Use simple words and short sentences. No hype.
 - Keep designs minimal.
-- **No music in any video.** Use his voice, other vocals, and natural sound effects instead. Do not suggest adding a music track.
+- **No music unless Sultan asks for it.** Use his voice, other vocals, and natural sound effects by default, and do not suggest adding a music track. Video 2 is an exception: he chose a track himself, kept very quiet under his voice.
 - Sultan gives rough ideas, often by voice. Improve them, keep his meaning, and say what changed and why.
 - When he edits a design himself, keep his edits.
 - Check facts before they go into a script. Correct technical mistakes, because developers will be watching.
@@ -60,7 +60,7 @@ His 3D work can tie the videos together, with the robot ninja as the host. Idea 
 
 ## 4. Taskit, the main example app
 
-- Spelling: the CV says **Taskit**; he has also written "Tasket". Confirm before anything goes on screen.
+- Spelling: the CV says **Taskit**; he has also written "Tasket". Video 2 uses Taskit on screen, the same as the app itself.
 - Offline-first study planner for Android and web, built in a team of two (December 2026).
 - Stack: Flutter, Dart, Provider, GoRouter, Hive, Supabase, FastAPI, LangGraph, MCP, Groq, Vercel.
 - The AI assistant turns a goal into a day-by-day plan.
@@ -108,13 +108,17 @@ The script is in `content-creation/scripts/video-1-intro-to-ai-agents.txt`. Edit
 - The example is Claude. Taskit is saved for the second video.
 - The brain, hands and context comparison was taken out of Video 1. Use it in a later video about what an AI agent is.
 
-### Video 2, current version: An AI agent makes my plan (103 words, about 47 seconds)
+### Video 2, final: An AI agent makes my plan (169 words, 69 seconds)
 
-The script is in `content-creation/scripts/video-2-ai-agent-builds-my-plan.txt`. Edit it there, not here.
+Finished on 29 December 2026 (draft 13). The script, as recorded, is in `content-creation/scripts/video-2-ai-agent-builds-my-plan.txt`.
 
-- Urdu and English mixed, with Sultan on camera and animations behind him.
-- Message: a chatbot's plan gets forgotten in the chat. An agent adds it to your tasks and reminds you.
+- Urdu and English mixed. Sultan's voice only, with a 3D toy-brick style student as the character. He is not on camera.
+- Example: "Teach me agentic memory and make a 20-day plan".
+- Message: a chatbot's plan gets forgotten in the chat. An agent asks first, then adds it to your tasks and reminds you.
 - Focus on what the agent does, not on the whole app.
+- Look: Taskit's colours and the Gabarito font. The agent robot plays the AI. The sword mascot appears only as the logo at the end.
+- The app's link goes in the pinned comment.
+- Keep important text out of the bottom fifth of the screen, because Instagram covers it.
 
 ### Earlier, longer version: What is an AI agent? (about 75 seconds)
 
@@ -238,8 +242,7 @@ These links are private to Sultan's accounts. A Claude Code session needs the fi
 
 ## 10. Still to decide
 
-- Taskit or Tasket?
-- On camera, or voiceover with visuals? The shot list depends on this.
+- On camera for later videos? Videos 1 and 2 use voiceover with animation.
 - Main goal: growing an audience or getting clients?
 - Which bio?
 - Which platforms besides Instagram? Are banners needed?
@@ -248,7 +251,6 @@ These links are private to Sultan's accounts. A Claude Code session needs the fi
 ## 11. Next steps
 
 1. Answer the open questions above.
-2. Write the Video 1 shot list.
-3. Record Taskit making a real plan.
-4. Write the agent memory script.
-5. Connect Taskit's MCP tool.
+2. Record Taskit making a real plan.
+3. Write the agent memory script.
+4. Connect Taskit's MCP tool.

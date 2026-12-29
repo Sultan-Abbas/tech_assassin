@@ -1,33 +1,56 @@
-(You, typing on your phone)
-Teach me React in 5 days.
+(He types in an AI chat)
+Teach me agentic memory and make a 20-day plan.
 
-(The plan appears. Fix your collar, very confident)
-Perfect plan. Ab mujhe billionaire banne se koi nahi rok sakta.
+(The plan appears. Sunglasses drop on, money falls)
+Plan toh ban gaya. Ab soch raha hoon, Microsoft mein jaoon ya Claude mein,
+kyunke ek naye CEO ki bhi toh zaroorat hogi na.
 
-(Cut: "30 days later". Different shirt, same excitement)
-Chalo, kuch naya seekhte hain. AI se ek plan banata hoon.
+(Sound: "hehe boy". Then a hard cut to black. Crickets)
+Kya thanda joke tha.
 
-(Start typing the same words. Notice the old chat: "Teach me React in 5 days. 30 days ago."
-Stop. Crickets. Look at the camera, embarrassed, for 4 seconds)
+(He sleeps for 30 days. Snoring and crickets. Then: "30 days later")
+Okay, chalo, aaj kuch naya seekhte hain.
+Ek kaam karta hoon, AI se ek plan bana leta hoon,
+taake main us ke saath stick reh sakoon.
 
-(Honest, a little quieter)
-The plan wasn't the problem. Woh chat mein hi reh gaya.
+(He starts typing the same words and sees the old chat: "30 days ago")
+Hain? Yeh kya?
 
-(Snap your fingers. The colour comes back and the robot appears)
-So my teammate and I built an AI agent.
+(Crickets. He covers his face. The plan is stuck inside the chat)
+The plan wasn't the problem, woh toh chat mein hi reh gaya.
 
-(The robot's head lights up. Taskit shows the plan)
-Its brain, the LLM, makes the plan. Phir poochta hai: add kar doon?
+(The agent robot appears)
+So I built an AI agent that helps you to stick to your plan.
 
-(Tap yes. The robot's hands snap on, and the tasks drop in)
-I say yes. Now it needs hands.
-Its MCP tools add a task for every day, reminder ke saath.
+(Its head lights up. Taskit shows the plan)
+The brain, the LLM, makes the plan.
+Phir sochta hai, phir poochta hai: add kar doon?
 
-(Your phone buzzes. Wait 2 seconds, look at it, then smile)
-This time, the plan found me.
+(He taps yes)
+I say yes.
 
-(Tick the first task in Taskit)
-Billionaire? Abhi nahi. Lekin Day 1 done.
+(The robot's hands appear. Tasks drop in, one for each day)
+Toh apne haathon se, MCP tools,
+us task ko add kar deta hai, reminder ke saath.
 
-(Talk to the viewer. The logo appears at the end)
-Aap agent se kaunsa kaam karwana chahein ge? Follow TechAssassin.
+(A notification: ding)
+This time, the plan sticks to me.
+
+(He ticks the first task. Confetti)
+Day 1 done.
+
+(Talk to the viewer. A comment box types examples)
+This was my use case. What's yours?
+What do you want your agent to do?
+
+(A fast feed freezes: STOP. It turns into task cards)
+So stop scrolling, start learning.
+
+(A finger taps Install. On screen: "Link in the pinned comment")
+Install the app now,
+
+(A brain levels up above his head)
+your brain deserves an upgrade too.
+
+(Logo. The Follow button changes to Following)
+Follow TechAssassin.
