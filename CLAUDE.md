@@ -225,7 +225,7 @@ When uploading to Instagram, don't zoom in on the crop screen, or the sword may 
 
 ### Where everything is
 
-- Repo: `content-creation/scripts` for scripts (.txt files), `content-creation/assets` for images and other assets
+- Repo: `content-creation/scripts` for scripts (.txt files), `content-creation/assets` for images and other assets, `content-creation/video-2-project` for the files that make the video
 - Drive, TechAssassin folder: https://drive.google.com/drive/folders/1DcoMFLF6hF21OMM-S8AQ7oLwgVKJkJzt
 - Drive, assets: https://drive.google.com/drive/folders/1tmU1W-wP69t9vhnXohj9OffZx0xiQmAK
 - Drive, scripts: https://drive.google.com/drive/folders/1-dl5K_TVaO8JrdOK1mZTR2KmQ9RVx2LH
@@ -331,6 +331,8 @@ Aim for 40 to 70 seconds, and shorter if the story allows it.
 
 ### How it is built
 
+- **The project files are in `content-creation/video-2-project`. Start every new video from a copy of that folder, and read its README first.** Do not rebuild the character or the robot from nothing.
+- Voice recordings, music and meme sounds are not in the repo, because it is public. Ask Sultan for them. Never commit them.
 - Each frame is drawn by a web page (HTML, SVG and three.js) at 540 x 960, captured at double size with Playwright, then joined with ffmpeg.
 - One timeline file holds the start time of every spoken word. Scenes, captions and sounds all read from it, so a new recording moves everything together.
 - When only the ending changes, render only the ending again.

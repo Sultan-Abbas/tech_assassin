@@ -1,0 +1,10 @@
+node_modules/
+audio/
+models/
+out/
+__pycache__/
+*.npy
+/*.wav
+page.html
+mark.json
+srv.pid

@@ -1,0 +1,11 @@
+{
+  "name": "techassassin-video-2",
+  "private": true,
+  "scripts": {
+    "sound": "bash make-sound.sh",
+    "video": "bash make-video.sh"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  }
+}
