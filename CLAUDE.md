@@ -108,6 +108,14 @@ The script is in `content-creation/scripts/video-1-intro-to-ai-agents.txt`. Edit
 - The example is Claude. Taskit is saved for the second video.
 - The brain, hands and context comparison was taken out of Video 1. Use it in a later video about what an AI agent is.
 
+### Video 2, current version: An AI agent makes my plan (103 words, about 47 seconds)
+
+The script is in `content-creation/scripts/video-2-ai-agent-builds-my-plan.txt`. Edit it there, not here.
+
+- Urdu and English mixed, with Sultan on camera and animations behind him.
+- Message: a chatbot's plan gets forgotten in the chat. An agent adds it to your tasks and reminds you.
+- Focus on what the agent does, not on the whole app.
+
 ### Earlier, longer version: What is an AI agent? (about 75 seconds)
 
 Sultan liked this one but wanted it shorter. Reuse it for a longer video.
